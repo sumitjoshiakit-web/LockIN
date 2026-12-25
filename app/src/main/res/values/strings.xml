@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LockIn</string>
+    <string name="accessibility_service_description">LockIn Accessibility Engine enforces Commitment Cycles, monitors active app usage, prevents unauthorized bypass of commitment restrictions, and detects distraction URLs in browsers.</string>
+    <string name="device_admin_description">LockIn Device Admin protection prevents unauthorized uninstallation or bypassing while a commitment cycle is actively running.</string>
+</resources>

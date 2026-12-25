@@ -1,0 +1,6 @@
+{
+  "name": "LockIn",
+  "description": "Strict digital discipline app with commitment cycles, anti-tamper enforcement, and non-bypassable app quotas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
